@@ -518,7 +518,7 @@
 
 ## cli 
 
-- [plannotator/plannotator-tui](https://github.com/plannotator/plannotator-tui) - Annotate Markdown in the terminal: select, comment, looks-good, delete; send the review to your agent.
+- [plannotator/plannotator-tui](https://github.com/plannotator/plannotator-tui) - Annotate Markdown or diffs in the terminal: select, comment, looks-good, delete; send the review to your agent.
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [Effect-TS/effect](https://github.com/Effect-TS/effect) - Build production-ready applications in TypeScript
 - [kottster/kottster](https://github.com/kottster/kottster) - Instant Node.js admin panel. Secure, self-hosted, and easy to set up
@@ -1830,7 +1830,7 @@
 
 ## tui 
 
-- [plannotator/plannotator-tui](https://github.com/plannotator/plannotator-tui) - Annotate Markdown in the terminal: select, comment, looks-good, delete; send the review to your agent.
+- [plannotator/plannotator-tui](https://github.com/plannotator/plannotator-tui) - Annotate Markdown or diffs in the terminal: select, comment, looks-good, delete; send the review to your agent.
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
 - [hatoo/oha](https://github.com/hatoo/oha) - Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation.
 - [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
