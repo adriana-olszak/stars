@@ -1399,7 +1399,7 @@
 - [oberonamsterdam/react-html-map](https://github.com/oberonamsterdam/react-html-map) - Declarative, composable and secure HTML rendering for React.
 - [beeman/nx-nest-graphql](https://github.com/beeman/nx-nest-graphql) - NX Workspace + Nest and GraphQL Starter repo
 - [diego3g/node-microservices-ddd](https://github.com/diego3g/node-microservices-ddd) - 🚢 Node.js microservice structure with DDD & Monorepo
-- [benjsicam/nestjs-graphql-microservices](https://github.com/benjsicam/nestjs-graphql-microservices) - GraphQL API with gRPC back-end microservices built using the NestJS framework. Used for learning/trial & boilerplate purposes only.
+- [benjsicam/full-stack-react-nestjs-graphql-microservices](https://github.com/benjsicam/full-stack-react-nestjs-graphql-microservices) - Full stack Web Application built on React + NestJS with GraphQL API and gRPC back-end microservices. Used for learning/trial & boilerplate purposes only.
 - [eonarheim/TypeState](https://github.com/eonarheim/TypeState) - A strongly typed finite state machine for TypeScript
 - [ovotech/castle](https://github.com/ovotech/castle) - Framework for building Kafka and avro based apps in typescript
 - [wtho/avro-decorators](https://github.com/wtho/avro-decorators) - Typescript class decorators to model your avro schema
