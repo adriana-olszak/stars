@@ -461,7 +461,7 @@
 - [gcanti/io-ts](https://github.com/gcanti/io-ts) - Runtime type system for IO decoding/encoding
 - [gcanti/fp-ts](https://github.com/gcanti/fp-ts) - Functional programming in TypeScript
 - [sindresorhus/type-fest](https://github.com/sindresorhus/type-fest) - A collection of essential TypeScript types
-- [benjsicam/full-stack-react-nestjs-graphql-microservices](https://github.com/benjsicam/full-stack-react-nestjs-graphql-microservices) - Full stack Web Application built on React + NestJS with GraphQL API and gRPC back-end microservices. Used for learning/trial & boilerplate purposes only.
+- [benjsicam/react-nestjs-graphql-microservices](https://github.com/benjsicam/react-nestjs-graphql-microservices) - Full stack Web Application built on React + NestJS with GraphQL API and gRPC back-end microservices. Used for learning/trial & boilerplate purposes only.
 - [unlight/prisma-nestjs-graphql](https://github.com/unlight/prisma-nestjs-graphql) - Generate object types, inputs, args, etc. from prisma schema file for usage with @nestjs/graphql module
 - [chnirt/nestjs-graphql-best-practice](https://github.com/chnirt/nestjs-graphql-best-practice) - NestJS (Express + TypeORM + GraphQL + MongoDB) codebase containing real world examples (CRUD, auth, advanced patterns, etc).
 - [notiz-dev/nestjs-prisma-starter](https://github.com/notiz-dev/nestjs-prisma-starter) - Starter template for NestJS 😻 includes GraphQL with Prisma Client, Passport-JWT authentication, Swagger Api and Docker
